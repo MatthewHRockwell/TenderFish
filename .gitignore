@@ -1,0 +1,12 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+*.db
+node_modules/
+.next/
+demo/*.mp4
+demo/*.mp3
+demo/*.png
+package-lock.json
